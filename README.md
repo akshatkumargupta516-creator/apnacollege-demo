@@ -1,3 +1,4 @@
 # apnacollege-demo
 This is my first Repository.
-author - akshat gupta
+<br>
+Author - akshat gupta
